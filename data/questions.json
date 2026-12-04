@@ -1,10 +1,9 @@
 [
   {
     "id": "stork-cantharidin-1951",
-    "category": "Mehrstufige Synthesen",
+    "category": "Bundeswettbewerb",
     "name": "BW 2022 — Cantharidin (Stork 1951)",
     "type": "composed",
-    "difficulty": "D",
     "source": "ÖChO Bundeswettbewerb 2022 (BW 48), Aufgabe 2 B — nach Stork, G. et al. J. Am. Chem. Soc. 1951, 73, 4501.",
     "intro": "Organische Chemie bei den alten Römern\n\nB. Synthese von Cantharidin\nStork, G.; van Tamelen, E. E.; Friedman, L. J.; Burgstahler, A. W. J. Am. Chem. Soc. 1951, 73, 4501.\n\nCantharidin ist ein Terpenoid, das Käfer je nach Spezies als Wehrsekret oder Sexuallockpheromon absondern. Heute weiß man, dass es ein starkes Gift ist, auch wenn ihm eine Wirkung als Aphrodisiakum nachgesagt wird. Dies soll Kriegsberichten zufolge schon Napoleons Truppen in Ägypten zum Verhängnis geworden sein. Die Soldaten ernährten sich von Fröschen, welche wiederum Käfer gefressen hatten, womit eine Bioakkumulation des Giftes in der Nahrungskette stattgefunden haben könnte. In diesem Beispiel wird die von dem Belgier J. Stork 1951 veröffentlichte Synthese von Cantharidin genauer betrachtet.",
     "sections": [
@@ -316,99 +315,10 @@
     ]
   },
   {
-    "id": "regio-hbr-propen-markownikow",
-    "category": "Theorie",
-    "name": "HBr-Addition an Propen",
-    "difficulty": "A",
-    "type": "composed",
-    "sections": [
-      {
-        "type": "multiple_choice",
-        "givens": {
-          "smiles": "CC=C",
-          "reagent_label": "HBr",
-          "reagent_label_below": ""
-        },
-        "prompt": "Welches Produkt entsteht bei der Addition von HBr an Propen unter polaren, peroxidfreien Bedingungen?",
-        "explanation": "Markownikow-Addition: Protonierung führt zum stabileren sekundären Carbenium-Ion; Bromid greift dort an. Mit Peroxiden liefe die Reaktion radikalisch (Anti-Markownikow) zum 1-Brompropan.",
-        "choices": [
-          {
-            "id": "a",
-            "smiles": "CCCBr",
-            "label": "1-Brompropan",
-            "correct": false
-          },
-          {
-            "id": "b",
-            "smiles": "CC(C)Br",
-            "label": "2-Brompropan",
-            "correct": true
-          }
-        ],
-        "related_reaction_id": "elektrophile-addition-hx"
-      }
-    ]
-  },
-  {
-    "id": "theorie-sn1-vs-sn2",
-    "category": "Theorie",
-    "name": "Faktoren SN1 vs SN2",
-    "difficulty": "B",
-    "type": "composed",
-    "sections": [
-      {
-        "type": "short_answer",
-        "prompt": "Nennen Sie die drei wichtigsten Faktoren, die bestimmen, ob eine nukleophile Substitution nach SN1 oder SN2 verläuft. Geben Sie für jeden Faktor an, welche Ausprägung welchen Mechanismus begünstigt.",
-        "expected_answer": "1) Substratstruktur: primär → SN2, tertiär → SN1 (sekundär: kontextabhängig). 2) Nukleophil: stark/polarisierbar → SN2, schwach → SN1. 3) Lösungsmittel: polar aprotisch (DMSO, DMF, MeCN) → SN2, polar protisch (H2O, ROH) → SN1 (Stabilisierung des Carbenium-Ions)."
-      }
-    ]
-  },
-  {
-    "id": "mechanismus-aldol-base",
-    "category": "Theorie",
-    "name": "Aldol-Addition (basisch) — Acetaldehyd",
-    "difficulty": "B",
-    "type": "composed",
-    "sections": [
-      {
-        "type": "mechanism",
-        "givens": {
-          "smiles": "CC=O.CC=O",
-          "reagent_label": "OH^-",
-          "reagent_label_below": ""
-        },
-        "prompt": "Skizzieren Sie die basenkatalysierte Aldol-Addition von zwei Molekülen Acetaldehyd. Welches Intermediat entsteht nach Deprotonierung, welches nach C-C-Bindungsbildung, und was ist das Endprodukt?",
-        "explanation": "Drei-Schritt-Mechanismus: Enolatbildung → C-C-Bindungsknüpfung → Protonierung.",
-        "mech_steps": [
-          {
-            "name": "Enolat",
-            "prompt": "Nach Deprotonierung in α-Position:",
-            "smiles": "[CH2-]C=O",
-            "explanation": "Hydroxid-Ion deprotoniert die α-Position. Das resultierende Enolat ist mesomeriestabilisiert."
-          },
-          {
-            "name": "Alkoxid-Intermediat",
-            "prompt": "Nach nucleophilem Angriff des Enolats auf das zweite Acetaldehyd-Molekül:",
-            "smiles": "CC([O-])CC=O",
-            "explanation": "Die nukleophile α-Position greift den Carbonyl-C des zweiten Aldehyds an."
-          },
-          {
-            "name": "Aldol",
-            "prompt": "Nach Protonenrückgabe vom Lösungsmittel:",
-            "smiles": "CC(O)CC=O",
-            "explanation": "Protonierung liefert das Aldol (3-Hydroxybutanal)."
-          }
-        ],
-        "related_reaction_id": "aldol-addition"
-      }
-    ]
-  },
-  {
     "id": "lw50-2024-rohypnol",
-    "category": "Mehrstufige Synthesen",
+    "category": "Landeswettbewerb",
     "name": "LW 2024 — Rohypnol (Flunitrazepam)",
     "type": "composed",
-    "difficulty": "C",
     "source": "ÖChO Landeswettbewerb 2024 (LW 50), Problem D.2",
     "intro": "K. o.-Tropfen – Nomenklatur, Isomerie & organische Synthese\n\nAls K. o.-Tropfen werden sedierend wirkende Substanzen bezeichnet, die, in Getränke oder Drogen gemischt, Menschen betäuben (knock out). Nach Erwachen können sich die Opfer meist nicht mehr an die Ereignisse erinnern.\nWährend eine geringe Dosis von z.B. GHB (Gamma-Hydroxybuttersäure, Liquid Ecstasy) enthemmend und stimulierend wirkt, kommt es bei höherer Dosierung zu Koordinationsstörungen, Schwindel, dann Müdigkeit oder gar Bewusstlosigkeit. Bei Überdosierung kann es zum Tod durch Atemlähmung kommen.\n„Vorsicht vor K. o.-Tropfen. Sei achtsam, hilf und sprich´s an. Ob in Bars oder auf Festen: Täter mischen K. o.-Tropfen in Getränke, um ihre Opfer damit zu betäuben. Die Betroffenen sind meistens Frauen und Mädchen….“ (Bundesministerium für Soziales, Gesundheit, Pflege und Konsumentenschutz am 20.4.2023)\nIn dieser Aufgabe werden einige solcher Substanzen beleuchtet, die besser therapeutisch als Schlaf- oder Beruhigungsmittel benutzt werden.",
     "sections": [
@@ -671,9 +581,8 @@
   },
   {
     "id": "lw49-2023-tazaroten",
-    "category": "Mehrstufige Synthesen",
+    "category": "Landeswettbewerb",
     "name": "LW 2023 — Tazaroten (Aknecreme)",
-    "difficulty": "C",
     "source": "ÖChO Landeswettbewerb 2023 (LW 49), Problem E",
     "intro": "Aknecreme - Synthese\n\nGegen Schuppenflechte oder Akne (vielleicht nach übermäßigem Schokoladeverzehr?) kann Tazaroten (Handelsnamen Zorac® oder Tazorac®) als Creme verschrieben werden. Die Creme enthält üblicherweise 0,05% (m/m) Tazaroten, der inaktiven Vorstufe des Wirkstoffes.\nIn dieser Aufgabe geht es um die Synthese von Tazaroten ausgehend von 2-Chlor-5-methylpyridin. Im ersten Teil findet die Bildung des Esters B statt. Im Reaktionsschema sind nicht alle Nebenprodukte (z.B. H_2O, HCl) angegeben.",
     "sections": [
@@ -1025,9 +934,8 @@
   },
   {
     "id": "lw48-2022-elemicin",
-    "category": "Mehrstufige Synthesen",
+    "category": "Landeswettbewerb",
     "name": "LW 2022 — Terpene und Phenylpropanoide: Elemicin",
-    "difficulty": "B",
     "source": "ÖChO Landeswettbewerb 2022 (LW 48), Problem E",
     "intro": "Organische Chemie – Terpene und Phenylpropanoide\n\nIn dieser Aufgabe geht es um Terpene und Phenylpropanoide. Terpene sind aus Isopreneinheiten (Isopren = 2-Methylbuta-1,3-dien) aufgebaut. Sie können in acyclische und cyclische (mit unterschiedlich vielen Ringen) Terpene eingeteilt werden. Manche Terpene sind Kohlenwasserstoffe, andere sind funktionalisiert.",
     "sections": [
@@ -1350,9 +1258,8 @@
   },
   {
     "id": "lw51-2025-cyclohexylethanol",
-    "category": "Mehrstufige Synthesen",
+    "category": "Landeswettbewerb",
     "name": "LW 2025 — 1-Cyclohexylethanol",
-    "difficulty": "A",
     "source": "ÖChO Landeswettbewerb 2025 (LW 51), Problem E.1",
     "intro": "Zwei Synthesen\n\nE.1 Synthese von 1-Cyclohexylethanol",
     "sections": [
@@ -1552,9 +1459,8 @@
   },
   {
     "id": "lw51-2025-sildenafil",
-    "category": "Mehrstufige Synthesen",
+    "category": "Landeswettbewerb",
     "name": "LW 2025 — Sildenafil (Viagra)",
-    "difficulty": "D",
     "source": "ÖChO Landeswettbewerb 2025 (LW 51), Problem E.2",
     "intro": "Zwei Synthesen\n\nE.2 Synthese von Sildenafil\nDer Arzneistoff Sildenafil (ursprünglich gegen Herzbeschwerden entwickelt, aber diesbezüglich wirkungslos) erlangte große Bekanntheit als er 1998 von Pfizer (USA) unter „Viagra“ als Abhilfe bei erektiler Dysfunktion auf den Markt kam. Hier geht es um die Synthese.",
     "sections": [
@@ -1832,9 +1738,8 @@
   },
   {
     "id": "lw45-2019-phenylacetylen-routen",
-    "category": "Mehrstufige Synthesen",
+    "category": "Landeswettbewerb",
     "name": "LW 2019 — Ein Student der organischen Chemie",
-    "difficulty": "B",
     "source": "ÖChO Landeswettbewerb 2019 (LW 45), Problem E",
     "intro": "Ein Student der organischen Chemie",
     "sections": [
@@ -2466,9 +2371,8 @@
   },
   {
     "id": "lw42-2015-phellandral",
-    "category": "Mehrstufige Synthesen",
+    "category": "Landeswettbewerb",
     "name": "LW 2016 — (−)-Phellandral",
-    "difficulty": "C",
     "source": "ÖChO Landeswettbewerb 2016 (LW 42) — Übungsfassung Mariazell 2018",
     "intro": "(–)-Phellandral ist ein Terpen des Eukalyptusöls. Es wird durch Tollens-Reagenz (ammonialkalische Silbernitratlösung) zur (–)-Phellandrensäure oxidiert, die unter Aufnahme von nur 1 mol Wasserstoff in Dihydrophellandrensäure übergeht.\n\nDie Elementaranalyse von Phellandral liefert folgende Werte: 78,95 % C, 10,50 % H, der Rest ist Sauerstoff. Die Molmasse liegt unter 200 g/mol.\n\nUm die Struktur von Phellandral zu bestimmen, wurde eine Totalsynthese durchgeführt.",
     "sections": [
@@ -2732,9 +2636,8 @@
   },
   {
     "id": "lw43-2017-papaverin",
-    "category": "Mehrstufige Synthesen",
+    "category": "Landeswettbewerb",
     "name": "LW 2017 — Papaverin",
-    "difficulty": "C",
     "source": "ÖChO Landeswettbewerb 2017 (LW 43), Problem E",
     "intro": "Organische Chemie\n\nDie Synthese von Papaverin\nPapaverin ist ein Alkaloid des Isochinolin-Typs und besitzt eine direkte krampflösende Wirkung auf die glatte Muskulatur. Es wird z. B. in der Herzchirurgie angewendet. Papaverin ist u.a. im Milchsaft des Schlafmohns enthalten. Nachdem der Österreicher G. Goldschmiedt die Strukturaufklärung durchgeführt hatte, folgte 1908 die erste Totalsynthese durch Pictet und Gams.\nWir wollen eine Synthese des Papaverins ausgehend von Vanillin betrachten:",
     "sections": [
@@ -2977,9 +2880,8 @@
   },
   {
     "id": "lw44-2018-oxybuprocain",
-    "category": "Mehrstufige Synthesen",
+    "category": "Landeswettbewerb",
     "name": "LW 2018 — Oxybuprocain",
-    "difficulty": "C",
     "source": "ÖChO Landeswettbewerb 2018 (LW 44), Problem E",
     "intro": "Drei organische Aufgaben",
     "sections": [
@@ -3415,9 +3317,8 @@
   },
   {
     "id": "lw50-2024-ghb-gbl",
-    "category": "Mehrstufige Synthesen",
+    "category": "Landeswettbewerb",
     "name": "LW 2024 — GHB → GBL (Lactonbildung)",
-    "difficulty": "A",
     "source": "ÖChO Landeswettbewerb 2024 (LW 50), Problem D.1 g/h",
     "intro": "K. o.-Tropfen – Nomenklatur, Isomerie & organische Synthese\n\nAls K. o.-Tropfen werden sedierend wirkende Substanzen bezeichnet, die, in Getränke oder Drogen gemischt, Menschen betäuben (knock out). Nach Erwachen können sich die Opfer meist nicht mehr an die Ereignisse erinnern.\nWährend eine geringe Dosis von z.B. GHB (Gamma-Hydroxybuttersäure, Liquid Ecstasy) enthemmend und stimulierend wirkt, kommt es bei höherer Dosierung zu Koordinationsstörungen, Schwindel, dann Müdigkeit oder gar Bewusstlosigkeit. Bei Überdosierung kann es zum Tod durch Atemlähmung kommen.\n„Vorsicht vor K. o.-Tropfen. Sei achtsam, hilf und sprich´s an. Ob in Bars oder auf Festen: Täter mischen K. o.-Tropfen in Getränke, um ihre Opfer damit zu betäuben. Die Betroffenen sind meistens Frauen und Mädchen….“ (Bundesministerium für Soziales, Gesundheit, Pflege und Konsumentenschutz am 20.4.2023)\nIn dieser Aufgabe werden einige solcher Substanzen beleuchtet, die besser therapeutisch als Schlaf- oder Beruhigungsmittel benutzt werden.\n\nD.1 Temazepam und GHB (4-Hydroxybutansäure)",
     "sections": [
@@ -3469,9 +3370,8 @@
   },
   {
     "id": "bw50-2024-merrilacton",
-    "category": "Mehrstufige Synthesen",
+    "category": "Bundeswettbewerb",
     "name": "BW 2024 — Merrilacton – gegen neurodegenerative Erkrankungen",
-    "difficulty": "D",
     "source": "ÖChO Bundeswettbewerb 2024 (BW 50), Aufgabe 2 B",
     "intro": "Von natürlichen Wirkstoffen gegen neurodegenerative Erkrankungen und Stress bei Pflanzen.\n\nB. Merrilacton – gegen neurodegenerative Erkrankungen",
     "sections": [
@@ -3720,9 +3620,8 @@
   },
   {
     "id": "bw50-2024-vitamin-e",
-    "category": "Mehrstufige Synthesen",
+    "category": "Bundeswettbewerb",
     "name": "BW 2024 — Vitamin E auch gegen neurodegenerative Erkrankungen",
-    "difficulty": "C",
     "source": "ÖChO Bundeswettbewerb 2024 (BW 50), Aufgabe 2 C",
     "intro": "Von natürlichen Wirkstoffen gegen neurodegenerative Erkrankungen und Stress bei Pflanzen.\n\nC. Vitamin E auch gegen neurodegenerative Erkrankungen",
     "sections": [
@@ -3972,9 +3871,8 @@
   },
   {
     "id": "bw50-2024-tyr-asp-dipeptid",
-    "category": "Mehrstufige Synthesen",
+    "category": "Bundeswettbewerb",
     "name": "BW 2024 — Synthese eines Dipeptids",
-    "difficulty": "C",
     "source": "ÖChO Bundeswettbewerb 2024 (BW 50), Aufgabe 2 D",
     "intro": "Von natürlichen Wirkstoffen gegen neurodegenerative Erkrankungen und Stress bei Pflanzen.\n\nD. Synthese eines Dipeptids\nDer Forschung ist es gelungen, die Rolle des Dipeptids (Tyr-Asp) bei der Wirkung auf eine bessere Resistenz bei Pflanzen gegenüber oxidativem und Salzstress zu beschreiben. Das Dipeptid veranlasst eine Modulation des pflanzlichen Glucosestoffwechsels in Richtung der Produktion von NADPH.",
     "sections": [
@@ -4233,9 +4131,8 @@
   },
   {
     "id": "bw51-2025-sapropterin",
-    "category": "Mehrstufige Synthesen",
+    "category": "Bundeswettbewerb",
     "name": "BW 2025 — Sapropterin (BH4-Analogon)",
-    "difficulty": "D",
     "source": "ÖChO Bundeswettbewerb 2025 (BW 51), Aufgabe 4 B",
     "intro": "Biochemie und organische Synthesen\n\nB. Synthese von Sapropterin\nSapropterin ist ein synthetisches Analogon von Tetrahydrobiopterin, einem wichtigen Co-Faktor für Enzyme, die Phenylalanin abbauen. Es wird zur Behandlung bestimmter Formen der Phenylketonurie (PKU) eingesetzt, bei denen eine Restaktivität der Phenylalaninhydroxylase vorhanden ist. Durch die Einnahme können der Phenylalaninspiegel im Blut gesenkt und die Diätanforderungen für PKU-Patienten möglicherweise erleichtert werden.",
     "sections": [
@@ -4430,9 +4327,8 @@
   },
   {
     "id": "bw51-2025-farnesol",
-    "category": "Mehrstufige Synthesen",
+    "category": "Bundeswettbewerb",
     "name": "BW 2025 — Farnesol – Strukturaufklärung und Synthese",
-    "difficulty": "C",
     "source": "ÖChO Bundeswettbewerb 2025 (BW 51), Aufgabe 4 D",
     "intro": "Biochemie und organische Synthesen\n\nD. Farnesol – Strukturaufklärung und Synthese\nFarnesol wurde um 1905 nach dem Farnese-Akazienbaum (Vachellia farnesiana) benannt, da die Substanz in der Essenz von dessen Blüten identifiziert wurde. In diesem Beispiel führen gleich mehrere Wege – Strukturaufklärung und Synthese – zur Struktur des Farnesols.",
     "sections": [
@@ -4792,9 +4688,8 @@
   },
   {
     "id": "bw51-2025-phenylketonurie",
-    "category": "Mehrstufige Synthesen",
+    "category": "Bundeswettbewerb",
     "name": "BW 2025 — Pathobiochemie im Stoffwechsel: Phenylketonurie",
-    "difficulty": "C",
     "source": "ÖChO Bundeswettbewerb 2025 (BW 51), Aufgabe 4 A",
     "intro": "Biochemie und organische Synthesen\n\nA. Pathobiochemie im Stoffwechsel: Phenylketonurie\nPhenylketonurie (PKU) ist eine erbliche Stoffwechselstörung, die die Verarbeitung der Aminosäure Phenylalanin A beeinträchtigt. Ohne Behandlung akkumuliert diese im Körper und kann schwere neurologische Schäden verursachen. Durch frühes Screening und eine gezielte Diät lässt sich die Erkrankung jedoch effektiv kontrollieren, sodass Betroffene ein weitgehend normales Leben führen können. Hier einige Stoffwechselpfade:",
     "sections": [
@@ -5112,9 +5007,8 @@
   },
   {
     "id": "bw51-2025-fettsaeure-biosynthese",
-    "category": "Mehrstufige Synthesen",
+    "category": "Bundeswettbewerb",
     "name": "BW 2025 — Biosynthese von Fettsäuren",
-    "difficulty": "B",
     "source": "ÖChO Bundeswettbewerb 2025 (BW 51), Aufgabe 5",
     "intro": "Biosynthese von Fettsäuren\n\nDie Fettsäurebiosynthese ist ein anaboler Prozess im Cytosol, bei dem Fettsäuren durch schrittweise Verlängerung aus C_2-Einheiten synthetisiert werden. In Eukaryoten und vielen Bakterien erfolgt die Synthese an einen Multienzymkomplex.",
     "sections": [
@@ -5416,9 +5310,8 @@
   },
   {
     "id": "bw49-2023-methylorange",
-    "category": "Mehrstufige Synthesen",
+    "category": "Bundeswettbewerb",
     "name": "BW 2023 — Methylorange (Azokupplung)",
-    "difficulty": "B",
     "source": "ÖChO Bundeswettbewerb 2023 (BW 49), Aufgabe 1 C (1.10)",
     "intro": "Anwendungen von Lithium\n\nC. Lithiumhydroxid\nDer Indikator Methylorange ist synthetisch durch eine Azokupplung zugänglich:",
     "sections": [
@@ -5491,9 +5384,8 @@
   },
   {
     "id": "bw49-2023-ibuprofen",
-    "category": "Mehrstufige Synthesen",
+    "category": "Bundeswettbewerb",
     "name": "BW 2023 — Ibuprofen",
-    "difficulty": "B",
     "source": "ÖChO Bundeswettbewerb 2023 (BW 49), Aufgabe 7 A",
     "intro": "Analgetisch bis komatös\n\nA. Ibuprofen\nMedien berichteten im Juli 2022: „In Deutschland kämpfen Apotheken aktuell mit Lieferengpässen bei Medikamenten für Kinder. Es fehlt vor allem an Fiebersäften mit den Wirkstoffen Ibuprofen und Paracetamol.“ Da könnte man doch auf die Idee kommen, auf bewährtes Synthesewissen zurückzugreifen und selbst mit der präparativen Arbeit zu beginnen. In dieser Aufgabe werden Sie sich zumindest am Papier mit der Synthese von Ibuprofen (C_13H_18O_2) beschäftigen.",
     "sections": [
@@ -5663,9 +5555,8 @@
   },
   {
     "id": "bw49-2023-benzocain",
-    "category": "Mehrstufige Synthesen",
+    "category": "Bundeswettbewerb",
     "name": "BW 2023 — Benzocain",
-    "difficulty": "B",
     "source": "ÖChO Bundeswettbewerb 2023 (BW 49), Aufgabe 7 B",
     "intro": "Analgetisch bis komatös\n\nB. Benzocain\nBenzocain gehört zur Wirkstoffgruppe der Lokalanästhetika. Es findet Einsatz in zahlreichen OTC-Präparaten zur Linderung schmerzhafter Beschwerden im Mund- und Rachenbereich. Ein Syntheseweg ausgehend vom Toluen (Methylbenzen) ist hier gezeigt:",
     "sections": [
@@ -5804,9 +5695,8 @@
   },
   {
     "id": "bw49-2023-lidocain",
-    "category": "Mehrstufige Synthesen",
+    "category": "Bundeswettbewerb",
     "name": "BW 2023 — Lidocain",
-    "difficulty": "B",
     "source": "ÖChO Bundeswettbewerb 2023 (BW 49), Aufgabe 7 C",
     "intro": "Analgetisch bis komatös\n\nC. Lidocain\nLidocain gehört ebenfalls zur Wirkstoffgruppe der Lokalanästhetika. Es wirkt lokalanästhetisch, schmerzlindernd, antiarrhythmisch und juckreizlindernd. Die Effekte beruhen auf der Hemmung des Einstroms von Natriumionen in die Neuronen über spannungsabhängige Natriumkanäle.",
     "sections": [
@@ -5895,9 +5785,8 @@
   },
   {
     "id": "bw49-2023-porphyrin",
-    "category": "Mehrstufige Synthesen",
+    "category": "Bundeswettbewerb",
     "name": "BW 2023 — Porphyrine",
-    "difficulty": "D",
     "source": "ÖChO Bundeswettbewerb 2023 (BW 49), Aufgabe 8 B",
     "intro": "Woodward und seine Grenzorbitale\n\nB. Porphyrine\nPorphyrine (nach altgriechisch πορφυρά, porphyrá, Purpurfarbstoff) sind Farbstoffe die aus vier Pyrrol-Ringen bestehen, welche durch vier Methingruppen zu einem Gesamtcyclus verknüpft sind. Prominente Vertreter sind Chlorophylle, das Häm (in Enzymen und Hämoglobin) und auch das porphyrinähnliche Corringerüst in Vitamin B12.\n\n1993 schlug Smith einen Mechanismus zur elektrochemischen Synthese von Porphyrinen vor.",
     "sections": [
@@ -5982,10 +5871,9 @@
   },
   {
     "id": "bw48-2022-butanon-reaktionen",
-    "category": "Mehrstufige Synthesen",
+    "category": "Bundeswettbewerb",
     "name": "BW 2022 — Einige Reaktionen aus der organischen Chemie",
     "type": "composed",
-    "difficulty": "B",
     "source": "ÖChO Bundeswettbewerb 2022 (BW 48), Aufgabe 2 A",
     "intro": "Organische Chemie bei den alten Römern\n\nA. Einige Reaktionen aus der organischen Chemie",
     "sections": [
@@ -6208,10 +6096,9 @@
   },
   {
     "id": "bw48-2022-z-jasmon",
-    "category": "Mehrstufige Synthesen",
+    "category": "Bundeswettbewerb",
     "name": "BW 2022 — (Z)-Jasmon",
     "type": "composed",
-    "difficulty": "C",
     "source": "ÖChO Bundeswettbewerb 2022 (BW 48), Aufgabe 2 E",
     "intro": "Organische Chemie bei den alten Römern\n\nE. Synthese von (Z)-Jasmon\nJasmon könnte chemisch betrachtet zu Cyclopentenonen gezählt werden. Als Duftstoff in Jasminblüten verwendeten bereits die Römer den Duft zur Parfumherstellung.",
     "sections": [
@@ -6370,9 +6257,8 @@
   },
   {
     "id": "bw48-2022-lysergsaeure-myers-allen",
-    "category": "Mehrstufige Synthesen",
+    "category": "Bundeswettbewerb",
     "name": "BW 2022 — Lysergsäure — Synthese des Allens G",
-    "difficulty": "D",
     "source": "ÖChO Bundeswettbewerb 2022 (BW 48), Aufgabe 4 B",
     "intro": "Lysergsäure stereochemisch\n\nB. Synthese der Lysergsäure\nDie erste Totalsynthese (racemischer) Lysergsäure gelang Woodward bereits 1956. 2011 veröffentlichten Fujii und Ohno eine enantioselektive Synthese mit einer Palladium-katalysierten Domino-Cyclisierung als Schlüsselschritt. Ausgangsmaterial dieses Schlüsselschritts ist das chirale Allen G.\nAllen G kann mithilfe der 1996 von Myers entwickelten Methode aus dem Propargylalkohol E hergestellt werden. Hier sehen Sie das Prinzip dieser Methode.",
     "sections": [
@@ -6514,9 +6400,8 @@
   },
   {
     "id": "bw48-2022-self-splicing-thioester",
-    "category": "Mehrstufige Synthesen",
+    "category": "Bundeswettbewerb",
     "name": "BW 2022 — Self-Splicing bei Proteinen",
-    "difficulty": "C",
     "source": "ÖChO Bundeswettbewerb 2022 (BW 48), Aufgabe 2 C",
     "intro": "Organische Chemie bei den alten Römern\n\nC. Self-Splicing bei Proteinen\n\nVerdanken wir unsere Existenz den proteinreichen Bohnen, die hauptverantwortlich waren, dass unsere Vorfahren in Europa nicht verhungerten? Wie wichtig Bohnen für die alten Römer:innen waren, zeigt sich daran, dass vier der bedeutendsten römischen Familien nach Hülsenfrüchten (sog. Fabaceae) benannt sind: Fabius (nach der Fava-Bohne), Lentulus (nach der Linse), Piso (nach der Erbse) und Cicero (nach der Kichererbse). Leider verschwand mit dem Untergang des Römischen Reiches das Wissen und die Wichtigkeit dieser Hülsenfrüchte. Erst später nahm die Bohne wieder einen wichtigen Stellenwert ein und sicherte die Ernährungssituation meinen Historiker:innen.\n\nProtein „self-splicing“ wurde 1990 erstmalig entdeckt. Dabei werden Thioester-Intermediate A gebildet. Es wird heutzutage auch in der Peptidsynthese verwendet.",
     "sections": [
@@ -6578,10 +6463,9 @@
   },
   {
     "id": "bw47-2021-thymol",
-    "category": "Mehrstufige Synthesen",
+    "category": "Bundeswettbewerb",
     "name": "BW 2021 — Aromastoff in Oregano aus p-Cymol",
     "type": "composed",
-    "difficulty": "B",
     "source": "ÖChO Bundeswettbewerb 2021 (BW 47), Aufgabe 2 A",
     "intro": "Kochen mit Chefkoch Scherl\n\nBeim Online-Kochen mit Chefkoch Scherl und seinen Assistenten ist die Chemie nicht zu kurz gekommen. Als köstliches Gericht wurde eine Lasagne zubereitet.\n\nA. Typisch italienischer Flair – Synthese von Oregano\nDer Aromastoff in Oregano (C) ist ein Monoterpen, das in keiner Lasagne fehlen darf.",
     "sections": [
@@ -6683,10 +6567,9 @@
   },
   {
     "id": "bw47-2021-capsaicin",
-    "category": "Mehrstufige Synthesen",
+    "category": "Bundeswettbewerb",
     "name": "BW 2021 — Scharfstoff der Chili aus Vanillin",
     "type": "composed",
-    "difficulty": "C",
     "source": "ÖChO Bundeswettbewerb 2021 (BW 47), Aufgabe 2 B",
     "intro": "Kochen mit Chefkoch Scherl\n\nBeim Online-Kochen mit Chefkoch Scherl und seinen Assistenten ist die Chemie nicht zu kurz gekommen. Als köstliches Gericht wurde eine Lasagne zubereitet.\n\nB. Echt scharf – von Vanillinzucker zu Chili\nFür ein brauchbares Lasagnerezept ist Chili unerlässlich. Chilis enthalten eine für die „Schärfe“ verantwortliche Substanz. Eigenartigerweise ist ein Edukt für dessen Synthese Vanillin.",
     "sections": [
@@ -6863,10 +6746,9 @@
   },
   {
     "id": "bw47-2021-carvon",
-    "category": "Mehrstufige Synthesen",
+    "category": "Bundeswettbewerb",
     "name": "BW 2021 — Inhaltsstoff des Kümmels",
     "type": "composed",
-    "difficulty": "D",
     "source": "ÖChO Bundeswettbewerb 2021 (BW 47), Aufgabe 2 C",
     "intro": "Kochen mit Chefkoch Scherl\n\nBeim Online-Kochen mit Chefkoch Scherl und seinen Assistenten ist die Chemie nicht zu kurz gekommen. Als köstliches Gericht wurde eine Lasagne zubereitet.\n\nC. Fit durch Krautsalat - Synthese Kümmel\nIn gutem Vitamin C-haltigen Krautsalat darf natürlich Kümmel nicht fehlen. Ein Inhaltsstoff desselben wird hier synthetisiert, wobei sich leider auch noch eine Wolke über das Schema gelegt hat (von F ist nur ein Teil zu sehen, der Rest ist mit R markiert).",
     "sections": [
@@ -7048,10 +6930,9 @@
   },
   {
     "id": "bw46-2020-conicein",
-    "category": "Mehrstufige Synthesen",
+    "category": "Bundeswettbewerb",
     "name": "BW 2020 — Conicein — pericyclische Synthese",
     "type": "composed",
-    "difficulty": "D",
     "source": "ÖChO Bundeswettbewerb 2020 (BW 46), Aufgabe 5 A",
     "intro": "Organische Synthesen\n\nA. Synthese von Conicein\n(Jung, M.E.; Choi, Y.M. J. Org. Chem. 1991, 56, 6729.)\n\nIn dieser Aufgabe geht es um die Synthese von Conicein, einem heterocyclischen Alkaloid. 1991 wurde es über elegante pericyclische Reaktionsschritte hergestellt.",
     "sections": [
@@ -7238,10 +7119,9 @@
   },
   {
     "id": "bw46-2020-bergamoten",
-    "category": "Mehrstufige Synthesen",
+    "category": "Bundeswettbewerb",
     "name": "BW 2020 — β-trans-Bergamoten (Pheromon)",
     "type": "composed",
-    "difficulty": "D",
     "source": "ÖChO Bundeswettbewerb 2020 (BW 46), Aufgabe 5 B",
     "intro": "Organische Synthesen\n\nB. Synthese von β-trans-Bergamoten\n(Corey, E. J. Desai, M.C. Tet. Lett. 1985, 26, 3535.)\n\nBergamotene bilden eine Gruppe isomerer Verbindungen, welche in verschiedenen Pflanzen, im Speziellen in ätherischen Ölen, vorkommen. In dieser Aufgabe geht es um die Synthese von β-trans-Bergamoten. Als Pheromon wirkt es verteidigend gegen den Angriff herbivorer Insekten, indem es natürliche Feinde dieser Insekten anlockt.",
     "sections": [
@@ -7484,9 +7364,8 @@
   },
   {
     "id": "bw46-2020-aspidospermin",
-    "category": "Mehrstufige Synthesen",
+    "category": "Bundeswettbewerb",
     "name": "BW 2020 — Aspidospermin (Stork-Synthese, 1963)",
-    "difficulty": "E",
     "source": "ÖChO Bundeswettbewerb 2020 (BW 46), Aufgabe 5 C",
     "intro": "Organische Synthesen\n\nC. Synthese von Aspidospermin\n(Stork, G.; Dolfini, J.E. J. Am. Chem. Soc. 1963, 85, 2872-2873.)\n\nIn dieser Aufgabe geht es um die Synthese von Aspidospermin, einem monoterpenoiden Indolalkaloid. Aspidospermin ist eines von über 100 bekannten Aspidosperma-Alkaloiden und wurde erstmalig von dem in Chile beheimateten Quebrachobaum isoliert.",
     "sections": [
@@ -7762,10 +7641,9 @@
   },
   {
     "id": "bw46-2020-prostaglandin-fragment",
-    "category": "Mehrstufige Synthesen",
+    "category": "Bundeswettbewerb",
     "name": "BW 2020 — Prostaglandin-Fragment (Corey 1975)",
     "type": "composed",
-    "difficulty": "C",
     "source": "ÖChO Bundeswettbewerb 2020 (BW 46), Aufgabe 5 D",
     "intro": "Organische Synthesen\n\nD. Synthese eines Prostaglandin-Fragments\n(Corey, E. J.; Ensley, H.E. J. Am. Chem. Soc. 1975, 97, 6908.)\n\nProstaglandine sind Derivate des Eicosans und wirken im tierischen und menschlichen Organismus als Gewebshormone. Sie spielen etwa bei einer Entzündungsreaktion, einer Form der unspezifischen Immunabwehr, eine bedeutsame Rolle. In dieser Aufgabe geht es um die Synthese eines speziellen Prostaglandin-Fragments.",
     "sections": [
@@ -7883,10 +7761,9 @@
   },
   {
     "id": "bw46-2020-pericyclic-da",
-    "category": "Mehrstufige Synthesen",
+    "category": "Bundeswettbewerb",
     "name": "BW 2020 — Zum organischen Abschluss wird es rein pericyclisch",
     "type": "composed",
-    "difficulty": "C",
     "source": "ÖChO Bundeswettbewerb 2020 (BW 46), Aufgabe 5 E",
     "intro": "Organische Synthesen\n\nE. Zum organischen Abschluss wird es rein pericyclisch\n\nDenken Sie bei den folgenden Aufgaben an die Woodward-Hoffmann-Regeln und die Begriffe kon- und disrotatorisch.",
     "sections": [
@@ -8049,10 +7926,9 @@
   },
   {
     "id": "bw45-2019-abscisinsaeure",
-    "category": "Mehrstufige Synthesen",
+    "category": "Bundeswettbewerb",
     "name": "BW 2019 — Abscisinsäure (ABA) — Pflanzenhormon-Synthese",
     "type": "composed",
-    "difficulty": "D",
     "source": "ÖChO Bundeswettbewerb 2019 (BW 45), Aufgabe 2 A",
     "intro": "Organische Chemie und Musik\n\nA. AB(B)A – „Take a Chance on Me“\n\nPhytohormone sind pflanzeneigene organische Verbindungen, die als primäre Botenstoffe Wachstum und Entwicklung der Pflanzen steuern und koordinieren.\nAbscisinsäure ist ein Phytohormon mit hemmender Wirkung. International gebräuchlich ist die Abkürzung ABA vom Englischen abscisic acid. Chemisch zählt sie zu den monocyclischen Sesquiterpenen. Diesen liegen drei Isopreneinheiten zugrunde. Mit mehr als 3000 Vertretern stellen die Sesquiterpene die größte Untergruppe der Terpene dar.\nIm Gegensatz zu vielen anderen Phytohormonen handelt es sich bei Abscisinsäure um einen Einzelstoff und nicht um eine Stoffgruppe.",
     "sections": [
@@ -8413,7 +8289,7 @@
   },
   {
     "id": "bw45-2019-twistan",
-    "category": "Mehrstufige Synthesen",
+    "category": "Bundeswettbewerb",
     "name": "BW 2019 — Twistan-Synthese — Käfig-Kohlenwasserstoff",
     "type": "composed",
     "source": "ÖChO Bundeswettbewerb 2019 (BW 45), Aufgabe 2 B",
@@ -8666,14 +8542,12 @@
         "prompt": "Bestimmen Sie die Symmetrieelemente von Twistan.",
         "expected_answer": "Lösungsheft: C_2-Achse, Inversionszentrum.\nAnmerkung: Tatsächlich besitzt Twistan D_2-Symmetrie (drei zueinander senkrechte C_2-Achsen, kein Inversionszentrum, keine Spiegelebene) – es ist chiral."
       }
-    ],
-    "difficulty": "D"
+    ]
   },
   {
     "id": "bw44-2018-lactid-pla",
-    "category": "Mehrstufige Synthesen",
+    "category": "Bundeswettbewerb",
     "name": "BW 2018 — Lactid → Polylactid (PLA)",
-    "difficulty": "B",
     "source": "ÖChO Bundeswettbewerb 2018 (BW 44), Aufgabe 3 A",
     "intro": "Organische Synthesen\n\nA. Polymerisation\n\nPolylactide, kurz PLA, sind Polymere, die durch ROP (ring opening polymerisation) gebildet werden können. Erstmalig beschrieben wurden Polylactide 1845 von Théophile-Jules Pelouze, der im Zuge der Isolierung von Milchsäure die Bildung von Oligo- und Polymeren beobachtete. Die aus PLA herstellbaren Thermoplaste erfreuen sich wegen ihrer biologischen Abbaubarkeit wachsender Beliebtheit. Beispielsweise stehen PLA-Mulchfolien für Landwirtschaft und Gartenbau mit herkömmlichen Folien aus PE im Wettbewerb. Ein Verfahren zur Herstellung von PLA aus Lactiden wurde 1932 entwickelt und 1954 von der Firma DuPont patentiert.",
     "sections": [
@@ -8841,10 +8715,9 @@
   },
   {
     "id": "bw44-2018-kaffeesaeure",
-    "category": "Mehrstufige Synthesen",
+    "category": "Bundeswettbewerb",
     "name": "BW 2018 — Kaffeesäure & Kaffeesäure-Ester",
     "type": "composed",
-    "difficulty": "D",
     "source": "ÖChO Bundeswettbewerb 2018 (BW 44), Aufgabe 3 B",
     "intro": "Organische Synthesen\n\nB. Synthese eines Kaffeesäurederivates\n\nIn dieser Aufgabe geht es um die Synthese eines Kaffeesäurederivates I, das neben 20 anderen Estern der Kaffeesäure in Bezug auf cytoprotektive Eigenschaften gegenüber H_2O_2-induzierter Cytotoxizität untersucht wurde.",
     "sections": [
@@ -9130,9 +9003,8 @@
   },
   {
     "id": "bw44-2018-colchicin",
-    "category": "Mehrstufige Synthesen",
+    "category": "Bundeswettbewerb",
     "name": "BW 2018 — Colchicin-Totalsynthese (Übersicht)",
-    "difficulty": "E",
     "source": "ÖChO Bundeswettbewerb 2018 (BW 44), Aufgabe 3 C",
     "intro": "Organische Synthesen\n\nC. Die Woodwardsynthese von Colchicin\n\nColchicin, das Hauptalkaloid der Herbstzeitlosen, ist einer der prominentesten Naturstoffe. Einerseits potentes Pflanzengift besitzt es andererseits großes pharmazeutisches Potential, da es als Mitose-Hemmstoff die Ausbildung des Spindelapparates inhibiert.\nErste Synthesen in den 50er Jahren setzten generelle Meilensteine in der Naturstoffsynthese. Nur wenige Zielverbindungen sind auf so facettenreiche Weise synthetisiert worden wie Colchicin. Die Reaktionsfolge in dieser Aufgabe geht auf den renommierten organischen Chemiker Woodward (1963) zurück. Ein besonderes Merkmal dieser Synthese ist die sehr frühe strategische Einführung der Stickstofffunktionalität am C-7. [1] Woodward wurde für seine Leistungen 1965 mit dem Nobelpreis für Chemie ausgezeichnet.\n\n[1] Graening, T. and Schmalz, H. (2004), Colchicin-Totalsynthesen im Vergleich: Eine Reise durch 50 Jahre Organische Synthesechemie. Angewandte Chemie, 116: 3292-3318. doi:10.1002/ange.200300615",
     "sections": [
@@ -9487,10 +9359,9 @@
   },
   {
     "id": "bw43-2017-atropin",
-    "category": "Mehrstufige Synthesen",
+    "category": "Bundeswettbewerb",
     "name": "BW 2017 — Atropin",
     "type": "composed",
-    "difficulty": "D",
     "source": "ÖChO Bundeswettbewerb 2017 (BW 43), Aufgabe 1 A",
     "intro": "Bicyclische Stickstoff-Verbindungen und Synthese\n\nIn dieser Aufgabe geht es um Tropan-Alkaloide, Derivate des Tropans, einem bicyclischen Amin mit dem IUPAC-Namen 8-Methyl-8-aza-bicyclo[3.2.1.]octan. Diese Tropan-Alkaloide werden von Pflanzen, vor allem Nachtschattengewächsen, zum Schutz vor Fressfeinden gebildet. Tropan-Derivate haben auch pharmazeutische Bedeutung erlangt. Daher beschäftigt sich die Wissenschaft schon seit rund 100 Jahren mit verschiedenen Synthesen dieser Alkaloide.\nIm ersten Aufgabenteil wird die Synthese von Atropin, dem Gift der Tollkirsche, behandelt. Im zweiten Teil geht es um Ferruginin, einem Agonisten nikotinischer Acetylcholinrezeptoren.",
     "sections": [
@@ -9800,7 +9671,7 @@
   },
   {
     "id": "bw43-2017-ferruginin",
-    "category": "Mehrstufige Synthesen",
+    "category": "Bundeswettbewerb",
     "name": "BW 2017 — Ferruginin — Tropan-Alkaloid",
     "type": "composed",
     "source": "ÖChO Bundeswettbewerb 2017 (BW 43), Aufgabe 1 B",
@@ -10070,15 +9941,13 @@
         "prompt": "Welches Molekül X wird im Schritt H→I abgespalten?",
         "expected_answer": "X = Methanal (Formaldehyd), H_2C=O, M = 30,03 g/mol."
       }
-    ],
-    "difficulty": "D"
+    ]
   },
   {
     "id": "bw42-2016-prontosil",
-    "category": "Mehrstufige Synthesen",
+    "category": "Bundeswettbewerb",
     "name": "BW 2016 — Prontosil",
     "type": "composed",
-    "difficulty": "B",
     "source": "ÖChO Bundeswettbewerb 2016 (BW 42), Aufgabe 1 A",
     "intro": "Manche Antibiotika\n\nDie österreichische Sandoz GmbH mit ihrem Werk in Tirol ist der größte Hersteller von Antibiotika und der einzige bedeutende Produzent von Penicillin in der westlichen Welt. Die Firma deckt etwa zwei Drittel der weltweiten Produktion an Penicillin V ab, dem säurestabilen Penicillin, das 1951 von zwei Kundler Wissenschaftlern entdeckt worden ist.\nDieses Penicillin V sowie drei weitere Antibiotika geben in dieser Aufgabe einen kleinen Einblick in Synthesewege der organischen Chemie.",
     "sections": [
@@ -10224,10 +10093,9 @@
   },
   {
     "id": "bw42-2016-chloramphenicol",
-    "category": "Mehrstufige Synthesen",
+    "category": "Bundeswettbewerb",
     "name": "BW 2016 — Chloramphenicol — Breitband-Antibiotikum",
     "type": "composed",
-    "difficulty": "C",
     "source": "ÖChO Bundeswettbewerb 2016 (BW 42), Aufgabe 1 B",
     "intro": "Manche Antibiotika\n\nDie österreichische Sandoz GmbH mit ihrem Werk in Tirol ist der größte Hersteller von Antibiotika und der einzige bedeutende Produzent von Penicillin in der westlichen Welt. Die Firma deckt etwa zwei Drittel der weltweiten Produktion an Penicillin V ab, dem säurestabilen Penicillin, das 1951 von zwei Kundler Wissenschaftlern entdeckt worden ist.\nDieses Penicillin V sowie drei weitere Antibiotika geben in dieser Aufgabe einen kleinen Einblick in Synthesewege der organischen Chemie.",
     "sections": [
@@ -10355,10 +10223,9 @@
   },
   {
     "id": "bw42-2016-trimethoprim",
-    "category": "Mehrstufige Synthesen",
+    "category": "Bundeswettbewerb",
     "name": "BW 2016 — Trimethoprim",
     "type": "composed",
-    "difficulty": "C",
     "source": "ÖChO Bundeswettbewerb 2016 (BW 42), Aufgabe 1 C",
     "intro": "Manche Antibiotika\n\nDie österreichische Sandoz GmbH mit ihrem Werk in Tirol ist der größte Hersteller von Antibiotika und der einzige bedeutende Produzent von Penicillin in der westlichen Welt. Die Firma deckt etwa zwei Drittel der weltweiten Produktion an Penicillin V ab, dem säurestabilen Penicillin, das 1951 von zwei Kundler Wissenschaftlern entdeckt worden ist.\nDieses Penicillin V sowie drei weitere Antibiotika geben in dieser Aufgabe einen kleinen Einblick in Synthesewege der organischen Chemie.",
     "sections": [
@@ -10508,9 +10375,8 @@
   },
   {
     "id": "bw42-2016-penicillin-v",
-    "category": "Mehrstufige Synthesen",
+    "category": "Bundeswettbewerb",
     "name": "BW 2016 — Penicillin V",
-    "difficulty": "C",
     "source": "ÖChO Bundeswettbewerb 2016 (BW 42), Aufgabe 1 D",
     "intro": "Manche Antibiotika\n\nDie österreichische Sandoz GmbH mit ihrem Werk in Tirol ist der größte Hersteller von Antibiotika und der einzige bedeutende Produzent von Penicillin in der westlichen Welt. Die Firma deckt etwa zwei Drittel der weltweiten Produktion an Penicillin V ab, dem säurestabilen Penicillin, das 1951 von zwei Kundler Wissenschaftlern entdeckt worden ist.\nDieses Penicillin V sowie drei weitere Antibiotika geben in dieser Aufgabe einen kleinen Einblick in Synthesewege der organischen Chemie.",
     "sections": [
@@ -10594,10 +10460,9 @@
   },
   {
     "id": "bw39-2013-grandisol",
-    "category": "Mehrstufige Synthesen",
+    "category": "Bundeswettbewerb",
     "name": "BW 2013 — Grandisol",
     "type": "composed",
-    "difficulty": "C",
     "source": "ÖChO Bundeswettbewerb 2013 (BW 39), Aufgabe 5 C",
     "intro": "Ebenso zur Substanzklasse der Terpene gehört das Grandisol, ein Cyclobutanderivat, an dem einige Strategien zur Synthese des Cyclobutan-Systems studiert wurden. (+)-Grandisol ist das Sexualpheromon des männlichen Baumwollkapselkäfers. Dieser Käfer verursacht jährlich großen Schäden z.B. an der amerikanischen Baumwollernte.",
     "sections": [
@@ -10946,10 +10811,9 @@
   },
   {
     "id": "bw47-2021-coffein",
-    "category": "Mehrstufige Synthesen",
+    "category": "Bundeswettbewerb",
     "name": "BW 2021 — Kaffee-Inhaltsstoff aus Uracil",
     "type": "composed",
-    "difficulty": "C",
     "source": "ÖChO Bundeswettbewerb 2021 (BW 47), Aufgabe 2 D",
     "intro": "Kochen mit Chefkoch Scherl\n\nBeim Online-Kochen mit Chefkoch Scherl und seinen Assistenten ist die Chemie nicht zu kurz gekommen. Als köstliches Gericht wurde eine Lasagne zubereitet.\n\nD. Wieder munter in Tirol mit einem „Schalale“ Kaffee – Synthese von Kaffee\nZur Nachspeise, Eispalatschinken passend, synthetisieren wir hier einen Inhaltsstoff von Kaffee.",
     "sections": [
@@ -11106,10 +10970,9 @@
   },
   {
     "id": "bw47-2021-yuehchukene",
-    "category": "Mehrstufige Synthesen",
+    "category": "Bundeswettbewerb",
     "name": "BW 2021 — Yuehchukene — Nazarov-Cyclisierung",
     "type": "composed",
-    "difficulty": "D",
     "source": "ÖChO Bundeswettbewerb 2021 (BW 47), Aufgabe 5 B",
     "sections": [
       {
@@ -11162,10 +11025,9 @@
   },
   {
     "id": "bw49-2023-hirsuten",
-    "category": "Mehrstufige Synthesen",
+    "category": "Bundeswettbewerb",
     "name": "BW 2023 — Hirsuten als Modellverbindung für Cyclisierungen und pericyclische Reaktionen",
     "type": "composed",
-    "difficulty": "D",
     "source": "ÖChO Bundeswettbewerb 2023 (BW 49), Aufgabe 8 C",
     "intro": "Woodward und seine Grenzorbitale\n\nC. Hirsuten als Modellverbindung für Cyclisierungen und pericyclische Reaktionen\nObwohl das Sesquiterpen Hirsuten biologisch inaktiv ist, hat es in der Synthese als Modell für Synthesen gedient (Ringerweiterungen, radikalische Cyclisierungen, Cycloadditionen und verschiedene Umlagerungen). Im Jahr 2002 berichteten Banwell et al. über die Herstellung von Hirsuten aus dem von Toluen abgeleiteten Cyclohexadien-Diol über eine Diels-Alder-Reaktion.\n\nDie hier gezeigte Synthese startet mit einer Di-Oxo-Verbindung.",
     "sections": [
@@ -11351,10 +11213,9 @@
   },
   {
     "id": "bw52-2026-maillard-zucker",
-    "category": "Mehrstufige Synthesen",
+    "category": "Bundeswettbewerb",
     "name": "BW 2026 — Maillardreaktion, Zuckerrätsel & Derivatisierung eines Zuckers",
     "type": "composed",
-    "difficulty": "C",
     "source": "ÖChO Bundeswettbewerb 2026 (BW 52), Aufgabe 4 A, B, F",
     "intro": "Von (bio)organischen Synthesen",
     "sections": [
@@ -11681,10 +11542,9 @@
   },
   {
     "id": "bw52-2026-xylit",
-    "category": "Mehrstufige Synthesen",
+    "category": "Bundeswettbewerb",
     "name": "BW 2026 — Xylit",
     "type": "composed",
-    "difficulty": "C",
     "source": "ÖChO Bundeswettbewerb 2026 (BW 52), Aufgabe 4 C",
     "intro": "Von (bio)organischen Synthesen\n\nC. Xylit\nMonosaccharide spielen im Stoffwechsel eine bedeutsame Rolle, ob in der Photosynthese (eigentlich die beste „Carbon Capture-Reaktion“), in der Glycolyse, bei der Gluconeogenese oder bei der Speicherung als osmotisch inaktives Glykogen, womit die Leber den Blutzucker regulieren kann.\nPflanzen (und auch die süßen Meerschweinchen) nutzen Teile des vorliegenden Stoffwechselweges für die Ascorbinsäure-Biosynthese oder zur Produktion von Xylit.",
     "sections": [
@@ -11883,10 +11743,9 @@
   },
   {
     "id": "bw52-2026-adrenosteron",
-    "category": "Mehrstufige Synthesen",
+    "category": "Bundeswettbewerb",
     "name": "BW 2026 — Totalsynthese von (+)-Adrenosteron",
     "type": "composed",
-    "difficulty": "D",
     "source": "ÖChO Bundeswettbewerb 2026 (BW 52), Aufgabe 4 D",
     "intro": "Info: Adrenosteron isch so ein Hormonzeugsl.",
     "sections": [
@@ -12184,10 +12043,9 @@
   },
   {
     "id": "bw52-2026-thymol-kuemmel",
-    "category": "Mehrstufige Synthesen",
+    "category": "Bundeswettbewerb",
     "name": "BW 2026 — Synthese von Thymol in Kümmel",
     "type": "composed",
-    "difficulty": "B",
     "source": "ÖChO Bundeswettbewerb 2026 (BW 52), Aufgabe 4 E",
     "intro": "Von (bio)organischen Synthesen\n\nE. Synthese von Thymol in Kümmel\nBenzaldehyd wird mit Nitriersäure zu A umgesetzt, anschließend erfolgt eine Reduktion der Carbonylgruppe mit Hydrazin/KOH, wobei B gebildet wird. B zeigt im NMR u.a. ein Singulett mit dem Integral 3 bei 1,5 ppm. B wird mit NaNO_2/HCl umgesetzt, die wässrige Aufarbeitung liefert C. C liefert mit 2-Chlorpropan und Aluminiumchlorid das Produkt Thymol (D, C_10H_14O).",
     "sections": [
@@ -12289,10 +12147,9 @@
   },
   {
     "id": "lw52-2026-fentanyl-diphenhydramin",
-    "category": "Mehrstufige Synthesen",
+    "category": "Landeswettbewerb",
     "name": "LW 2026 — Fentanyl, Benzocain & Diphenhydramin",
     "type": "composed",
-    "difficulty": "B",
     "source": "ÖChO Landeswettbewerb 2026 (LW 52), Probleme D, E, F",
     "intro": "Opioide\n\nSchon um 4000 v. Chr. nutzten Sumerer und Ägypter das aus Schlafmohn gewonnene Opium zu Rausch- und Betäubungszwecken, und auch in China spielte es früh eine medizinische Rolle. Im Lauf der Zeit wurden daraus „Opioide“ entwickelt. Sie werden in der Medizin zur Behandlung starker und stärkster Schmerzen eingesetzt.",
     "sections": [
@@ -12875,10 +12732,9 @@
   },
   {
     "id": "bw50-2024-warmup-bromierung",
-    "category": "Mehrstufige Synthesen",
+    "category": "Bundeswettbewerb",
     "name": "BW 2024 — Warming up – Reaktionen",
     "type": "composed",
-    "difficulty": "B",
     "source": "ÖChO Bundeswettbewerb 2024 (BW 50), Aufgabe 2 A",
     "intro": "Von natürlichen Wirkstoffen gegen neurodegenerative Erkrankungen und Stress bei Pflanzen.\n\nA. Warming up – Reaktionen\nFolgende drei Alkene werden mit Brom zur Reaktion gebracht.",
     "sections": [
@@ -13065,7 +12921,6 @@
     "id": "biochem-glykolyse",
     "category": "Biochemie",
     "name": "Glykolyse — von Glucose zu Pyruvat",
-    "difficulty": "B",
     "intro": "Die Glykolyse (Embden-Meyerhof-Parnas-Weg) ist der zentrale Abbauweg der Glucose und läuft im Cytosol praktisch aller Zellen ab. In zehn enzymkatalysierten Schritten wird ein Molekül Glucose (C_6) in zwei Moleküle Pyruvat (C_3) zerlegt.\n\nVorbereitungsphase (Schritte 1–5): Unter Einsatz von 2 ATP wird Glucose zweimal phosphoryliert und in zwei Triosephosphate gespalten.\nErtragsphase (Schritte 6–10): Jedes Glycerinaldehyd-3-phosphat wird oxidiert; dabei entstehen pro Triose 1 NADH und 2 ATP.\n\nHinweis: Alle Verbindungen sind offenkettig in der Fischer-Projektion gezeichnet (C1 oben). Ⓟ steht für eine Phosphatgruppe –PO_3H_2 (bei pH 7 überwiegend –PO_3^2−).",
     "sections": [
       {

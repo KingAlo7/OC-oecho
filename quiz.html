@@ -44,10 +44,6 @@
   --shadow-sm:0 1px 2px rgba(60,55,40,0.04);
   --shadow-md:0 2px 8px rgba(60,55,40,0.06);
   --header-h:56px;
-  --diff-A:#6fa385; --diff-A-soft:rgba(111,163,133,0.10);
-  --diff-B:#7491b8; --diff-B-soft:rgba(116,145,184,0.10);
-  --diff-C:#b8884d; --diff-C-soft:rgba(184,136,77,0.10);
-  --diff-D:#9a7fad; --diff-D-soft:rgba(154,127,173,0.10);
 }
 *{box-sizing:border-box;margin:0;padding:0;}
 html,body{height:100%;overflow:hidden;}
@@ -110,13 +106,6 @@ header{background:var(--surface);border-bottom:1px solid var(--border);padding:0
 .sidebar .search-wrap{max-width:none;margin-bottom:0.85rem;}
 .no-results{padding:1.2rem 1rem;font-size:0.84rem;line-height:1.5;color:var(--muted);}
 .no-results[hidden]{display:none;}
-.diff-filter{display:flex;gap:0.3rem;margin-top:0.4rem;}
-.diff-pill{flex:1;padding:0.32rem 0;border:1px solid var(--border);background:var(--surface);color:var(--muted);font-size:0.72rem;font-weight:700;text-align:center;border-radius:5px;cursor:pointer;transition:all 0.12s;user-select:none;}
-.diff-pill:hover{color:var(--text);}
-.diff-pill.diff-A.active{border-color:var(--diff-A);background:var(--diff-A-soft);color:var(--text);}
-.diff-pill.diff-B.active{border-color:var(--diff-B);background:var(--diff-B-soft);color:var(--text);}
-.diff-pill.diff-C.active{border-color:var(--diff-C);background:var(--diff-C-soft);color:var(--text);}
-.diff-pill.diff-D.active{border-color:var(--diff-D);background:var(--diff-D-soft);color:var(--text);}
 
 .cat-group{border-bottom:1px solid var(--border);}
 .cat-header{display:flex;align-items:center;gap:0.55rem;padding:0.62rem 0.95rem;cursor:pointer;font-size:0.75rem;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:0.06em;transition:all 0.12s;user-select:none;}
@@ -132,15 +121,8 @@ header{background:var(--surface);border-bottom:1px solid var(--border);padding:0
 .q-link:hover{color:var(--text);background:var(--surface2);}
 .q-link.active{color:var(--accent);border-left-color:var(--accent);background:var(--accent-soft);font-weight:600;}
 .q-link.hidden{display:none;}
-.q-link .diff-badge{margin-top:1px;}
 /* Long names wrap to a second line instead of being cut off mid-word. */
 .q-link .q-name{flex:1;min-width:0;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;overflow-wrap:break-word;}
-.diff-badge{display:inline-flex;align-items:center;justify-content:center;min-width:16px;height:16px;padding:0 4px;border-radius:3px;font-size:0.62rem;font-weight:700;line-height:1;border:1px solid currentColor;background:transparent;flex-shrink:0;}
-.diff-badge.diff-A{color:var(--diff-A);} .diff-badge.diff-B{color:var(--diff-B);} .diff-badge.diff-C{color:var(--diff-C);} .diff-badge.diff-D{color:var(--diff-D);}
-.q-link.diff-A:not(.active){border-left-color:var(--diff-A-soft);}
-.q-link.diff-B:not(.active){border-left-color:var(--diff-B-soft);}
-.q-link.diff-C:not(.active){border-left-color:var(--diff-C-soft);}
-.q-link.diff-D:not(.active){border-left-color:var(--diff-D-soft);}
 .type-tag{font-size:0.6rem;padding:0.05rem 0.35rem;border-radius:3px;background:var(--surface2);color:var(--muted);border:1px solid var(--border);font-weight:600;text-transform:uppercase;letter-spacing:0.04em;}
 .src-tag{font-size:0.58rem;padding:0.05rem 0.3rem;border-radius:3px;background:transparent;color:var(--muted2);border:1px solid var(--border);font-weight:500;flex-shrink:0;max-width:90px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
 
@@ -579,7 +561,6 @@ header{background:var(--surface);border-bottom:1px solid var(--border);padding:0
 
 /* Touch screens: finger-sized targets (≥ 40 px) */
 @media (pointer:coarse){
-  .diff-pill{min-height:40px;padding:0;display:flex;align-items:center;justify-content:center;}
   .cat-header{padding-top:0.8rem;padding-bottom:0.8rem;}
   .q-link{padding-top:0.7rem;padding-bottom:0.7rem;}
   .brand-home{padding:0.6rem 0;margin:-0.6rem 0;}
@@ -653,14 +634,7 @@ header{background:var(--surface);border-bottom:1px solid var(--border);padding:0
 <div class="layout">
   <nav class="sidebar" id="sidebar">
     <div class="sidebar-top">
-      <div class="sidebar-label">Schwierigkeit</div>
-      <div class="diff-filter" id="diff-filter">
-        <div class="diff-pill diff-A active" data-diff="A" onclick="toggleDiff('A')" title="Einsteiger/innen" role="button" tabindex="0" aria-pressed="true">A</div>
-        <div class="diff-pill diff-B active" data-diff="B" onclick="toggleDiff('B')" title="LW / JÖChO" role="button" tabindex="0" aria-pressed="true">B</div>
-        <div class="diff-pill diff-C active" data-diff="C" onclick="toggleDiff('C')" title="BW" role="button" tabindex="0" aria-pressed="true">C</div>
-        <div class="diff-pill diff-D active" data-diff="D" onclick="toggleDiff('D')" title="Spezial" role="button" tabindex="0" aria-pressed="true">D</div>
-      </div>
-      <div class="sidebar-label" style="margin-top:0.85rem">Kategorien</div>
+      <div class="sidebar-label">Kategorien</div>
     </div>
     <div id="cat-list"></div>
     <div class="no-results" id="no-results" hidden></div>
@@ -674,12 +648,11 @@ header{background:var(--surface);border-bottom:1px solid var(--border);padding:0
 let questions = [];
 let reactionsIdx = {};  // id → reaction (for related-reaction tooltips)
 let activeId = null;
-let diffFilter = new Set(['A','B','C','D']);
 
 const TYPE_LABEL = {
   synthesis: 'Synthese',
   multiple_choice: 'Multiple Choice',
-  short_answer: 'Theorie',
+  short_answer: 'Kurzantwort',
   mechanism: 'Mechanismus'
 };
 
@@ -728,23 +701,20 @@ const TYPE_GROUP_LABEL = {
   synthesis:       'Synthese-Aufgaben',
   mechanism:       'Mechanismen',
   multiple_choice: 'Multiple Choice',
-  short_answer:    'Theorie / Kurzantwort',
+  short_answer:    'Kurzantwort',
   composed:        'Sonstige'
 };
 
-function qVisible(q) {
-  return !q.difficulty || diffFilter.has(q.difficulty);
-}
-
-/* Two categories: multi-step syntheses first, everything else is theory.
-   Within a category the list is alphabetical ("BW 2016 — …" < "LW 2017 — …"). */
-const CAT_ORDER = ['Mehrstufige Synthesen', 'Theorie'];
+/* One category per competition (Landeswettbewerb, then Bundeswettbewerb),
+   followed by any other category. Within a category the list is
+   alphabetical ("BW 2016 — …" < "BW 2017 — …"). */
+const CAT_ORDER = ['Landeswettbewerb', 'Bundeswettbewerb'];
 const byName = (a, b) => (a.name || '').localeCompare(b.name || '', 'de', { numeric: true, sensitivity: 'base' });
 
 function buildSidebar() {
   const groups = {};
   for (const q of questions) {
-    const c = q.category || 'Theorie';
+    const c = q.category || 'Sonstige';
     (groups[c] = groups[c] || []).push(q);
   }
   const orderedTypes = [
@@ -755,20 +725,15 @@ function buildSidebar() {
   document.getElementById('cat-list').innerHTML = orderedTypes.map(typeKey => {
     const items = groups[typeKey].slice().sort(byName);
     const label = typeKey;
-    const visibleN = items.filter(qVisible).length;
-    return `<div class="cat-group" data-cat="${x(typeKey)}"${visibleN===0?' style="display:none"':''}>
+    return `<div class="cat-group" data-cat="${x(typeKey)}">
       <div class="cat-header" onclick="toggleCat(this)" role="button" tabindex="0" aria-expanded="false">
         <span class="cat-arrow">▶</span>
         <span>${renderLatexLabel(label)}</span>
-        <span class="cat-count">${visibleN}</span>
+        <span class="cat-count">${items.length}</span>
       </div>
       <div class="cat-items">
         ${items.map(q => {
-          const d = q.difficulty || '';
-          const badge = d ? `<span class="diff-badge diff-${d}">${d}</span>` : '';
-          const hidden = !qVisible(q) ? ' hidden' : '';
-          const diffCls = d ? ' diff-'+d : '';
-          return `<div class="q-link${diffCls}${hidden}" id="link-${x(q.id)}" onclick="showQuestion('${x(q.id)}')" role="button" tabindex="0" title="${x(ChemText.plain(q.name))}">${badge}<span class="q-name">${renderLatexLabel(q.name)}</span></div>`;
+          return `<div class="q-link" id="link-${x(q.id)}" onclick="showQuestion('${x(q.id)}')" role="button" tabindex="0" title="${x(ChemText.plain(q.name))}"><span class="q-name">${renderLatexLabel(q.name)}</span></div>`;
         }).join('')}
       </div>
     </div>`;
@@ -787,15 +752,6 @@ function syncCatHeaders() {
     h.setAttribute('aria-expanded', h.classList.contains('open') ? 'true' : 'false'));
 }
 
-function toggleDiff(d) {
-  const pill = document.querySelector(`.diff-pill[data-diff="${d}"]`);
-  if (diffFilter.has(d)) { diffFilter.delete(d); pill.classList.remove('active'); }
-  else                   { diffFilter.add(d);    pill.classList.add('active');    }
-  pill.setAttribute('aria-pressed', diffFilter.has(d) ? 'true' : 'false');
-  buildSidebar();
-  const s = document.getElementById('search').value;
-  if (s.trim()) globalSearch(s);
-}
 function toggleCat(h) { h.classList.toggle('open'); syncCatHeaders(); }
 function openSidebarFor(id) {
   const link = document.getElementById('link-'+id);
@@ -825,18 +781,18 @@ function showWelcome() {
     <div class="welcome">
       <div class="welcome-logo">${LOGO_SVG}</div>
       <h1>OC <span class="red">Quiz</span></h1>
-      <p>Interaktive Aufgaben rund um organische Chemie: mehrstufige Synthesen mit schrittweisem Lösungspfad, Regioselektivität, Mechanismen und Theorie. Jede Lösung verlinkt zurück auf die passende Reaktion unter Reaktionen.</p>
+      <p>Interaktive Aufgaben rund um organische Chemie: Synthesen aus Landes- und Bundeswettbewerb mit schrittweisem Lösungspfad und Mechanismen. Jede Lösung verlinkt zurück auf die passende Reaktion unter Reaktionen.</p>
       <div class="welcome-stats">${statsHtml}</div>
       <button class="welcome-cta" type="button" onclick="setSidebar(true)">Aufgabe auswählen</button>
     </div>`;
 }
 
 /* Neighbours of a task in the sidebar's order: same category, by name,
-   within the difficulty filter (the task itself always counts). */
+*/
 function neighbours(q) {
-  const cat = q.category || 'Theorie';
+  const cat = q.category || 'Sonstige';
   const list = questions
-    .filter(x => (x.category || 'Theorie') === cat && (qVisible(x) || x.id === q.id))
+    .filter(x => (x.category || 'Sonstige') === cat)
     .sort(byName);
   const i = list.findIndex(x => x.id === q.id);
   return { prev: list[i - 1] || null, next: list[i + 1] || null, i, n: list.length };
@@ -1460,7 +1416,6 @@ function showQuestion(id) {
         <span class="cat-name">${x(q.category)}</span>
         <span class="sep">›</span>
         <span class="crumb-current">${renderLatexLabel(q.name)}</span>
-        ${q.difficulty ? `<span class="diff-badge diff-${q.difficulty}">${q.difficulty}</span>` : ''}
       </div>
       <h1 class="q-title">${renderLatexLabel(q.name)}</h1>
       ${q.source ? `<div class="q-source">${renderLatexLabel(q.source)}</div>` : ''}
@@ -1486,7 +1441,7 @@ function globalSearch(qstr) {
     links.forEach(link => {
       const id  = link.id.replace('link-','');
       const q   = questions.find(x => x.id === id);
-      const hit = qVisible(q) && (!s
+      const hit = (!s
         || q.name.toLowerCase().includes(s)
         || (q.category||'').toLowerCase().includes(s)
         || (TYPE_GROUP_LABEL[qPrimaryType(q)]||'').toLowerCase().includes(s)

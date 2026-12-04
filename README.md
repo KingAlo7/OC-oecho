@@ -30,6 +30,8 @@ Interaktives Nachschlagewerk für organische Chemie auf IChO-Niveau, mit Quiz-Mo
 - Erzeugt mit `node tools/seed-mechanisms.js` (ergänzt nur fehlende, `--force` überschreibt alle, `--only=id,id` nur diese). Die Zeichnungen stehen kapitelweise in `tools/mech-NN-*.js`, gebaut mit `tools/lib-mech.js`: Jede Spezies ist ein Fragment in eigenen Koordinaten; `S.step({ row: [a, '→', b, '+', c], curly })` reiht sie mit Pfeilen und „+“ auf und verschiebt dabei nur in x — ein Gerüst, das in jedem Schritt an derselben Stelle gezeichnet ist, bleibt dort stehen. Lässt man bei einem Mechanismuspfeil die Seite weg, wird die mit mehr Platz gewählt (`away: S.centre([...])` lässt Pfeile um einen cyclischen Übergangszustand nach außen biegen). Liegen zwei Atome übereinander, warnt das Skript.
 
 ### Quiz (`quiz.html`)
+Die Seitenleiste gruppiert nach Wettbewerb: **Landeswettbewerb** (LW) und **Bundeswettbewerb** (BW), dazu weitere Kategorien wie Biochemie. Innerhalb einer Gruppe alphabetisch („BW 2016 — …“ vor „BW 2017 — …“).
+
 Jede Frage ist eine **Aufgabe aus Abschnitten** (`type: "composed"`) — so wie eine BW-Angabe aus A., B., C. besteht. Es gibt keinen Fragen-Typ mehr zu wählen; gewählt wird pro Abschnitt:
 
 | Abschnitts-Typ | Beschreibung |
@@ -207,11 +209,12 @@ Damit sich Einträge vergleichen lassen, ist die Orientierung überall dieselbe:
 
 ### `data/questions.json` — Quizfragen
 
-Array von Fragenobjekten. Jede Frage hat `type: "composed"` und ein Array `sections`; die Felder `id`, `category`, `name` sind Pflicht, `difficulty`, `source`, `intro`, `hints` optional.
+Array von Fragenobjekten. Jede Frage hat `type: "composed"` und ein Array `sections`; die Felder `id`, `category`, `name` sind Pflicht, `source`, `intro`, `hints` optional. `category` ist der Wettbewerb (`Landeswettbewerb` / `Bundeswettbewerb`) oder eine eigene Kategorie (z. B. `Biochemie`).
 
 ```json
 {
   "id": "bw43-2017-atropin",
+  "category": "Bundeswettbewerb",
   "type": "composed",
   "name": "Atropin — Tropin + Tropasäure (BW 2017)",
   "sections": [ { "type": "synthesis", "title": "Strang 1", "scheme": { } } ]

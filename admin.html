@@ -992,26 +992,28 @@ const SECTION_TYPES = [
 ];
 const SECTION_TYPE_LABEL = Object.fromEntries(SECTION_TYPES.map(t => [t.id, t.label]));
 
+/* Quiz categories: one per competition. Biochemie etc. are added as extra categories. */
+const QUIZ_CATS = ['Landeswettbewerb', 'Bundeswettbewerb'];
+
 function renderQList(qstr='') {
   const f = (qstr || '').toLowerCase();
-  // Syntheses first, then theory; alphabetical inside each group.
-  const ORDER = ['Mehrstufige Synthesen', 'Theorie'];
-  const all = [...new Set(questions.map(q => q.category||'Theorie'))];
+  // One group per competition (LW, then BW), then any other category;
+  // alphabetical inside each group.
+  const ORDER = QUIZ_CATS;
+  const all = [...new Set(questions.map(q => q.category||'Sonstige'))];
   const cats = [...ORDER.filter(c => all.includes(c)), ...all.filter(c => !ORDER.includes(c)).sort()];
   const html = cats.map(cat => {
     const items = questions.map((q,i)=>({q,i})).filter(({q}) =>
-      (q.category||'Theorie')===cat && (!f
+      (q.category||'Sonstige')===cat && (!f
         || (q.name||'').toLowerCase().includes(f)
         || (q.id||'').toLowerCase().includes(f)))
       .sort((a, b) => (a.q.name||'').localeCompare(b.q.name||'', 'de', { numeric: true, sensitivity: 'base' }));
     if (!items.length) return '';
     return `<div class="cat-hdr">${x(cat)} <span>${items.length}</span></div>`
       + items.map(({q,i}) => {
-          const d = q.difficulty;
-          const badge = d ? `<span class="diff-badge diff-${d}">${d}</span>` : '';
           const nSec = (q.sections || []).length;
           const typeTag = nSec ? `<span class="q-type-tag">${nSec} Abschnitt${nSec===1?'':'e'}</span>` : '';
-          return `<div class="rxn-row${selQ===i?' active':''}${d?' diff-row-'+d:''}" onclick="selQFn(${i})">${badge}${ChemText.html(q.name||'(unbenannt)')}${typeTag}</div>`;
+          return `<div class="rxn-row${selQ===i?' active':''}" onclick="selQFn(${i})">${ChemText.html(q.name||'(unbenannt)')}${typeTag}</div>`;
         }).join('');
   }).join('') || '<div style="padding:1rem;color:var(--muted);font-size:0.82rem">Keine Treffer</div>';
   const list = document.getElementById('q-list');
@@ -1047,26 +1049,15 @@ function getReactionOptions(selectedId) {
 }
 
 function buildQForm(q) {
-  // Exactly two categories.
-  const cats = ['Mehrstufige Synthesen', 'Theorie'];
-  if (q.category && !cats.includes(q.category)) cats.push(q.category);
+  const cats = [...QUIZ_CATS];
+  for (const c of new Set(questions.map(y => y.category).filter(Boolean)))
+    if (!cats.includes(c)) cats.push(c);
   const catOpts = cats.map(c => `<option value="${x(c)}"${q.category===c?' selected':''}>${x(c)}</option>`).join('');
 
   document.getElementById('q-edit-panel').innerHTML = `
     <div class="fsec">
       <div class="fsec-title">Identität</div>
-      <div class="row2">
-        <div class="field"><label>ID</label><input class="fi" id="q-id" value="${x(q.id||'')}" oninput="mu()"></div>
-        <div class="field"><label>Schwierigkeit</label>
-          <select class="fi" id="q-diff" onchange="mu()">
-            <option value="" ${!q.difficulty?'selected':''}>— Keine —</option>
-            <option value="A" ${q.difficulty==='A'?'selected':''}>A — Einsteiger/innen</option>
-            <option value="B" ${q.difficulty==='B'?'selected':''}>B — LW / JÖChO</option>
-            <option value="C" ${q.difficulty==='C'?'selected':''}>C — BW</option>
-            <option value="D" ${q.difficulty==='D'?'selected':''}>D — Spezial</option>
-          </select>
-        </div>
-      </div>
+      <div class="field"><label>ID</label><input class="fi" id="q-id" value="${x(q.id||'')}" oninput="mu()"></div>
       <div class="field"><label>Name</label><input class="fi" id="q-name" value="${x(q.name||'')}" oninput="mu()"></div>
       <div class="field"><label>Kategorie</label>
         <select class="fi" id="q-cat" onchange="qCatToggle(this)">${catOpts}</select>
@@ -2913,8 +2904,6 @@ function collectQ() {
     name: document.getElementById('q-name').value.trim(),
     type: 'composed'
   };
-  const diff = document.getElementById('q-diff').value;
-  if (diff) q.difficulty = diff;
   const src = document.getElementById('q-source').value.trim();
   if (src) q.source = src;
   const intro = document.getElementById('q-intro').value.trim();
@@ -2953,7 +2942,7 @@ async function saveQ() {
 function newQ() {
   const q = {
     id: 'q-'+Date.now(),
-    category: 'Mehrstufige Synthesen',
+    category: 'Bundeswettbewerb',
     name: 'Neue Frage',
     type: 'composed',
     sections: [{ type: 'synthesis', title: 'Schema', scheme: { nodes: [], edges: [] } }]

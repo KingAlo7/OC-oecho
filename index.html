@@ -653,7 +653,6 @@ function renderPractice(id) {
     <div class="rxn-practice-head">Üben <span>· ${n === 1 ? '1 Aufgabe verwendet' : n + ' Aufgaben verwenden'} diese Reaktion</span></div>
     <div class="practice-list">${list.map(q => `
       <a class="practice-link" href="./quiz.html#${encodeURIComponent(q.id)}">
-        ${/^[A-D]$/.test(q.difficulty || '') ? `<span class="diff-badge diff-${q.difficulty}">${q.difficulty}</span>` : ''}
         <span>${ct(q.name)}</span><span class="practice-arrow" aria-hidden="true">→</span>
       </a>`).join('')}
     </div>`;
